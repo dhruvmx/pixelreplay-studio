@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #171624;
+  color: #fffafa;
+  font:
+    16px system-ui,
+    sans-serif;
+  margin: auto;
+  padding: 22px;
+  max-width: 955px;
+}
+header,
+.row,
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+header {
+  border-bottom: 1px solid #49475d;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+}
+h1 {
+  font: bold 34px monospace;
+  letter-spacing: -2px;
+  margin: 0;
+  color: #cfef81;
+}
+span,
+p {
+  font: 14px/1.6 monospace;
+  color: #cac7de;
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 295px;
+  gap: 36px;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  aspect-ratio: 1;
+  margin: 14px 0;
+  border: 5px solid #68647d;
+  touch-action: none;
+  user-select: none;
+  background: white;
+  cursor: crosshair;
+}
+#grid i {
+  box-shadow: inset 0 0 0 0.5px #9291a44d;
+}
+#grid i:hover,
+#grid:focus-visible .cursor {
+  outline: 2px solid #ff355e;
+  outline-offset: -2px;
+}
+fieldset,
+.reel {
+  margin: 0 0 20px;
+  border: 1px solid #555267;
+  border-radius: 14px;
+  padding: 19px;
+  background: #242336;
+  min-width: 0;
+}
+legend,
+h2 {
+  font: bold 19px monospace;
+  margin: 0;
+}
+button,
+select {
+  background: #37354c;
+  color: white;
+  border: 1px solid #67647c;
+  padding: 12px;
+  border-radius: 8px;
+  font: bold 15px system-ui;
+  cursor: pointer;
+  min-height: 44px;
+}
+button:hover {
+  border-color: white;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#palette {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+  margin: 10px 0;
+}
+button[aria-pressed="true"] {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+label {
+  margin: 18px 0;
+}
+input {
+  width: 80px;
+  height: 42px;
+  background: none;
+  border: 0;
+}
+#sample {
+  width: 100%;
+  margin-top: 18px;
+}
+#play,
+#modes [aria-pressed="true"] {
+  color: #191724;
+  background: #cfef81;
+}
+progress {
+  width: 100%;
+  height: 10px;
+  accent-color: #cfef81;
+  margin: 18px 0;
+}
+#play {
+  flex: 1;
+}
+#status {
+  text-align: right;
+}
+@media (max-width: 720px) {
+  main {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  body {
+    padding: 12px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+  header {
+    margin: 8px 0 16px;
+  }
+  button {
+    font-size: 14px;
+    padding: 8px;
+  }
+  #palette {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  fieldset {
+    padding: 12px;
+  }
+}
